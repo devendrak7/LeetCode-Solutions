@@ -11,15 +11,28 @@
  */
 class Solution {
 public:
-    vector<int> preOrder(TreeNode* root,vector <int> &pre){
+    // vector<int> preOrder(TreeNode* root,vector <int> &pre){
+    //     if(root==NULL) return pre;
+    //     pre.push_back(root->val);
+    //     preOrder(root->left,pre);
+    //     preOrder(root->right,pre);
+    //     return pre;
+    // }
+    vector<int> preorderTraversal(TreeNode* root) {
+        // vector <int>pre;
+        // return preOrder(root,pre);
+        vector<int> pre;
         if(root==NULL) return pre;
-        pre.push_back(root->val);
-        preOrder(root->left,pre);
-        preOrder(root->right,pre);
+        stack<TreeNode*>st;
+        st.push(root);
+        while(!st.empty()){
+            TreeNode* node=st.top();
+            st.pop();
+            pre.push_back(node->val);
+            if(node->right!=NULL) st.push(node->right);
+            if(node->left!=NULL) st.push(node->left);
+        }
         return pre;
     }
-    vector<int> preorderTraversal(TreeNode* root) {
-        vector <int>pre;
-        return preOrder(root,pre);
-    }
+
 };
