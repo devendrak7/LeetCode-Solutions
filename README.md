@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/devendrak7/LeetCode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Simulation
 |  |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1089-duplicate-zeros) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Queue
 |  |
 | ------- |
