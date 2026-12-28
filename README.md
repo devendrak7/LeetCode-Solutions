@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1006-clumsy-factorial](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1006-clumsy-factorial) |
 | [1920-build-array-from-permutation](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [1006-clumsy-factorial](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1006-clumsy-factorial) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/devendrak7/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 ## Two Pointers
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [1006-clumsy-factorial](https://github.com/devendrak7/LeetCode-Solutions/tree/master/1006-clumsy-factorial) |
 | [2104-sum-of-subarray-ranges](https://github.com/devendrak7/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
