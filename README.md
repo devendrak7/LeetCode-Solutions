@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0152-maximum-product-subarray](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/devendrak7/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
