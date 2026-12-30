@@ -2,13 +2,13 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         unordered_map<string,int> um;
-        for(int i=0;i<arr.size();i++){
-            um[arr[i]]++;
+        for(const auto &str : arr){
+            um[str]++;
         }
-        for(int i=0;i<arr.size();i++){
-            if(um[arr[i]]==1){
+        for(const auto &str:arr){
+            if(um[str]==1){
                 k--;
-                if(k==0) return arr[i];
+                if(k==0) return str;
             }
         }    
         return "";
